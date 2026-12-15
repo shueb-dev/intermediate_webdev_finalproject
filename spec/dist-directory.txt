@@ -1,0 +1,5 @@
+asset favicon.ico 15 KiB [emitted]
+asset main.js 3.28 KiB [compared for emit] (name: main)
+asset index.html 1.17 KiB [emitted]
+./src/script.js 932 bytes [built] [code generated]
+webpack 5.77.0 compiled successfully in 133 ms
